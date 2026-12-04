@@ -595,7 +595,7 @@ CodMpio,Municipio,Departamento,Latitud,Longitud,Registros,Hechos,HechosPor100,Vi
 44847,Uribia,La Guajira,11.711904,-72.265906,14,0,0.0,Sin hechos en medios,1,Uribia (La Guajira)
 44855,Urumita,La Guajira,10.560169,-73.012507,3,0,0.0,Pocos registros (menos de 10),5,Urumita (La Guajira)
 44874,Villanueva,La Guajira,10.608774,-72.977583,2,0,0.0,Pocos registros (menos de 10),5,Villanueva (La Guajira)
-47001,Santa Marta,Magdalena,11.204679,-74.199829,182,6,3.3,Cobertura esperada,3,Santa Marta (Magdalena)
+47001,Santa Marta,Magdalena,11.204679,-74.199829,182,5,2.7,Cobertura esperada,3,Santa Marta (Magdalena)
 47030,Algarrobo,Magdalena,10.188059,-74.061132,2,0,0.0,Pocos registros (menos de 10),5,Algarrobo (Magdalena)
 47053,Aracataca,Magdalena,10.589791,-74.186702,12,2,16.7,Cobertura alta,4,Aracataca (Magdalena)
 47058,Ariguaní,Magdalena,9.847047,-74.236515,12,0,0.0,Sin hechos en medios,1,Ariguaní (Magdalena)
