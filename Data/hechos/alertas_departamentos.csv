@@ -1,18 +1,18 @@
 Departamento,Recientes,Esperados,Variacion,Alerta,Periodo
-Huila,7,3.2,119.0,Aumento,2026-10-29 a 2026-12-23
+Huila,7,3.3,112.0,Aumento,2026-10-29 a 2026-12-23
 Valle del Cauca,7,3.1,126.0,Aumento,2026-10-29 a 2026-12-23
 Córdoba,4,1.6,150.0,Aumento,2026-10-29 a 2026-12-23
 Magdalena,4,1.8,122.0,Aumento,2026-10-29 a 2026-12-23
 Quindío,4,1.1,264.0,Aumento,2026-10-29 a 2026-12-23
 Putumayo,3,1.1,173.0,Aumento,2026-10-29 a 2026-12-23
-Antioquia,9,18.6,-52.0,Disminución,2026-10-29 a 2026-12-23
-Tolima,4,8.2,-51.0,Disminución,2026-10-29 a 2026-12-23
+Antioquia,9,18.7,-52.0,Disminución,2026-10-29 a 2026-12-23
+Tolima,4,8.5,-53.0,Disminución,2026-10-29 a 2026-12-23
 Atlántico,1,3.7,-73.0,Disminución,2026-10-29 a 2026-12-23
-"Bogotá, D.C.",23,13.6,69.0,Normal,2026-10-29 a 2026-12-23
-Bolívar,5,5.6,-11.0,Normal,2026-10-29 a 2026-12-23
-Caldas,5,5.8,-14.0,Normal,2026-10-29 a 2026-12-23
-Santander,4,6.6,-39.0,Normal,2026-10-29 a 2026-12-23
-Cundinamarca,3,4.8,-38.0,Normal,2026-10-29 a 2026-12-23
+"Bogotá, D.C.",24,13.7,75.0,Normal,2026-10-29 a 2026-12-23
+Bolívar,5,5.7,-12.0,Normal,2026-10-29 a 2026-12-23
+Caldas,5,5.9,-15.0,Normal,2026-10-29 a 2026-12-23
+Santander,4,6.7,-40.0,Normal,2026-10-29 a 2026-12-23
+Cundinamarca,3,4.9,-39.0,Normal,2026-10-29 a 2026-12-23
 Norte de Santander,3,1.6,87.0,Normal,2026-10-29 a 2026-12-23
 Meta,2,0.3,567.0,Normal,2026-10-29 a 2026-12-23
 Boyacá,1,1.8,-44.0,Normal,2026-10-29 a 2026-12-23
@@ -28,4 +28,4 @@ Guaviare,0,0.2,-100.0,Normal,2026-10-29 a 2026-12-23
 La Guajira,0,1.1,-100.0,Normal,2026-10-29 a 2026-12-23
 Nariño,0,1.6,-100.0,Normal,2026-10-29 a 2026-12-23
 Risaralda,0,1.3,-100.0,Normal,2026-10-29 a 2026-12-23
-Sucre,0,0.8,-100.0,Normal,2026-10-29 a 2026-12-23
+Sucre,0,1.0,-100.0,Normal,2026-10-29 a 2026-12-23
