@@ -1,31 +1,31 @@
 Departamento,Recientes,Esperados,Variacion,Alerta,Periodo
-Huila,7,3.3,112.0,Aumento,2026-10-29 a 2026-12-23
-Valle del Cauca,7,3.1,126.0,Aumento,2026-10-29 a 2026-12-23
-Córdoba,4,1.6,150.0,Aumento,2026-10-29 a 2026-12-23
-Magdalena,4,1.8,122.0,Aumento,2026-10-29 a 2026-12-23
-Quindío,4,1.1,264.0,Aumento,2026-10-29 a 2026-12-23
-Putumayo,3,1.1,173.0,Aumento,2026-10-29 a 2026-12-23
-Antioquia,9,18.7,-52.0,Disminución,2026-10-29 a 2026-12-23
-Tolima,4,8.5,-53.0,Disminución,2026-10-29 a 2026-12-23
-Atlántico,1,3.7,-73.0,Disminución,2026-10-29 a 2026-12-23
-"Bogotá, D.C.",24,13.7,75.0,Normal,2026-10-29 a 2026-12-23
-Bolívar,5,5.7,-12.0,Normal,2026-10-29 a 2026-12-23
-Caldas,5,5.9,-15.0,Normal,2026-10-29 a 2026-12-23
-Santander,4,6.7,-40.0,Normal,2026-10-29 a 2026-12-23
-Cundinamarca,3,4.9,-39.0,Normal,2026-10-29 a 2026-12-23
-Norte de Santander,3,1.6,87.0,Normal,2026-10-29 a 2026-12-23
-Meta,2,0.3,567.0,Normal,2026-10-29 a 2026-12-23
-Boyacá,1,1.8,-44.0,Normal,2026-10-29 a 2026-12-23
-Casanare,1,1.5,-33.0,Normal,2026-10-29 a 2026-12-23
-Cesar,1,1.1,-9.0,Normal,2026-10-29 a 2026-12-23
-Chocó,1,0.3,233.0,Normal,2026-10-29 a 2026-12-23
-Amazonas,0,0.2,-100.0,Normal,2026-10-29 a 2026-12-23
-Arauca,0,0.3,-100.0,Normal,2026-10-29 a 2026-12-23
-"Archipiélago de San Andrés, Providencia y Santa Catalina",0,0.3,-100.0,Normal,2026-10-29 a 2026-12-23
-Caquetá,0,0.2,-100.0,Normal,2026-10-29 a 2026-12-23
-Cauca,0,0.5,-100.0,Normal,2026-10-29 a 2026-12-23
-Guaviare,0,0.2,-100.0,Normal,2026-10-29 a 2026-12-23
-La Guajira,0,1.1,-100.0,Normal,2026-10-29 a 2026-12-23
-Nariño,0,1.6,-100.0,Normal,2026-10-29 a 2026-12-23
-Risaralda,0,1.3,-100.0,Normal,2026-10-29 a 2026-12-23
-Sucre,0,1.0,-100.0,Normal,2026-10-29 a 2026-12-23
+Huila,7,3.2,119.0,Aumento,2026-11-01 a 2026-12-26
+Valle del Cauca,7,3.0,133.0,Aumento,2026-11-01 a 2026-12-26
+Magdalena,4,1.7,135.0,Aumento,2026-11-01 a 2026-12-26
+Quindío,4,1.1,264.0,Aumento,2026-11-01 a 2026-12-26
+Putumayo,3,1.1,173.0,Aumento,2026-11-01 a 2026-12-26
+Antioquia,8,18.1,-56.0,Disminución,2026-11-01 a 2026-12-26
+Tolima,4,8.1,-51.0,Disminución,2026-11-01 a 2026-12-26
+Atlántico,0,3.5,-100.0,Disminución,2026-11-01 a 2026-12-26
+"Bogotá, D.C.",24,13.2,82.0,Normal,2026-11-01 a 2026-12-26
+Caldas,5,5.7,-12.0,Normal,2026-11-01 a 2026-12-26
+Bolívar,4,5.7,-30.0,Normal,2026-11-01 a 2026-12-26
+Santander,4,6.5,-38.0,Normal,2026-11-01 a 2026-12-26
+Boyacá,3,1.7,76.0,Normal,2026-11-01 a 2026-12-26
+Cundinamarca,3,4.6,-35.0,Normal,2026-11-01 a 2026-12-26
+Córdoba,3,1.7,76.0,Normal,2026-11-01 a 2026-12-26
+Meta,2,0.3,567.0,Normal,2026-11-01 a 2026-12-26
+Norte de Santander,2,1.7,18.0,Normal,2026-11-01 a 2026-12-26
+Casanare,1,1.4,-29.0,Normal,2026-11-01 a 2026-12-26
+Cesar,1,1.1,-9.0,Normal,2026-11-01 a 2026-12-26
+Chocó,1,0.3,233.0,Normal,2026-11-01 a 2026-12-26
+Amazonas,0,0.2,-100.0,Normal,2026-11-01 a 2026-12-26
+Arauca,0,0.3,-100.0,Normal,2026-11-01 a 2026-12-26
+"Archipiélago de San Andrés, Providencia y Santa Catalina",0,0.3,-100.0,Normal,2026-11-01 a 2026-12-26
+Caquetá,0,0.2,-100.0,Normal,2026-11-01 a 2026-12-26
+Cauca,0,0.5,-100.0,Normal,2026-11-01 a 2026-12-26
+Guaviare,0,0.2,-100.0,Normal,2026-11-01 a 2026-12-26
+La Guajira,0,1.0,-100.0,Normal,2026-11-01 a 2026-12-26
+Nariño,0,1.6,-100.0,Normal,2026-11-01 a 2026-12-26
+Risaralda,0,1.3,-100.0,Normal,2026-11-01 a 2026-12-26
+Sucre,0,0.8,-100.0,Normal,2026-11-01 a 2026-12-26
