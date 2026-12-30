@@ -1,24 +1,24 @@
 Departamento,Recientes,Esperados,Variacion,Alerta,Periodo
-Valle del Cauca,7,2.9,141.0,Aumento,2026-11-05 a 2026-12-30
+Valle del Cauca,7,3.0,133.0,Aumento,2026-11-05 a 2026-12-30
 Boyacá,4,1.7,135.0,Aumento,2026-11-05 a 2026-12-30
 Magdalena,4,1.7,135.0,Aumento,2026-11-05 a 2026-12-30
 Putumayo,3,1.1,173.0,Aumento,2026-11-05 a 2026-12-30
 Santander,3,6.5,-54.0,Disminución,2026-11-05 a 2026-12-30
 Atlántico,0,3.4,-100.0,Disminución,2026-11-05 a 2026-12-30
-"Bogotá, D.C.",24,12.6,90.0,Normal,2026-11-05 a 2026-12-30
-Antioquia,10,17.5,-43.0,Normal,2026-11-05 a 2026-12-30
-Tolima,6,8.0,-25.0,Normal,2026-11-05 a 2026-12-30
+"Bogotá, D.C.",24,12.8,87.0,Normal,2026-11-05 a 2026-12-30
+Antioquia,11,17.7,-38.0,Normal,2026-11-05 a 2026-12-30
+Tolima,6,8.1,-26.0,Normal,2026-11-05 a 2026-12-30
 Huila,5,3.4,47.0,Normal,2026-11-05 a 2026-12-30
-Bolívar,4,5.5,-27.0,Normal,2026-11-05 a 2026-12-30
-Caldas,4,5.5,-27.0,Normal,2026-11-05 a 2026-12-30
-Cundinamarca,3,4.3,-30.0,Normal,2026-11-05 a 2026-12-30
+Bolívar,4,5.6,-29.0,Normal,2026-11-05 a 2026-12-30
+Caldas,4,5.6,-29.0,Normal,2026-11-05 a 2026-12-30
+Cundinamarca,3,4.4,-32.0,Normal,2026-11-05 a 2026-12-30
 Córdoba,3,1.7,76.0,Normal,2026-11-05 a 2026-12-30
 Meta,2,0.3,567.0,Normal,2026-11-05 a 2026-12-30
-Norte de Santander,2,1.5,33.0,Normal,2026-11-05 a 2026-12-30
+Norte de Santander,2,1.6,25.0,Normal,2026-11-05 a 2026-12-30
 Casanare,1,1.4,-29.0,Normal,2026-11-05 a 2026-12-30
 Cesar,1,1.1,-9.0,Normal,2026-11-05 a 2026-12-30
 Chocó,1,0.3,233.0,Normal,2026-11-05 a 2026-12-30
-Quindío,1,1.5,-33.0,Normal,2026-11-05 a 2026-12-30
+Quindío,1,1.6,-38.0,Normal,2026-11-05 a 2026-12-30
 Amazonas,0,0.2,-100.0,Normal,2026-11-05 a 2026-12-30
 Arauca,0,0.3,-100.0,Normal,2026-11-05 a 2026-12-30
 "Archipiélago de San Andrés, Providencia y Santa Catalina",0,0.3,-100.0,Normal,2026-11-05 a 2026-12-30
@@ -26,6 +26,6 @@ Caquetá,0,0.2,-100.0,Normal,2026-11-05 a 2026-12-30
 Cauca,0,0.5,-100.0,Normal,2026-11-05 a 2026-12-30
 Guaviare,0,0.2,-100.0,Normal,2026-11-05 a 2026-12-30
 La Guajira,0,0.9,-100.0,Normal,2026-11-05 a 2026-12-30
-Nariño,0,1.5,-100.0,Normal,2026-11-05 a 2026-12-30
+Nariño,0,1.6,-100.0,Normal,2026-11-05 a 2026-12-30
 Risaralda,0,1.2,-100.0,Normal,2026-11-05 a 2026-12-30
 Sucre,0,0.8,-100.0,Normal,2026-11-05 a 2026-12-30
